@@ -1,0 +1,11 @@
+Appointment #1 | 2026-12-12 09:00 | +213 555 010 101
+مرحبًا Sara Benali، نذكّرك بموعدك لخدمة Dental check-up يوم 2026-12-12 على الساعة 09:00 مع Dr. Amrani. إذا احتجت تغيير الموعد، رد على هذه الرسالة.
+
+Appointment #2 | 2026-12-12 11:00 | +33 6 12 34 56 78
+Bonjour Yanis Martin, nous vous rappelons votre rendez-vous pour Haircut le 2026-12-12 à 11:00 avec Nadia - Salon. Répondez à ce message si vous devez le déplacer.
+
+Appointment #3 | 2026-12-12 13:00 | +44 7700 900123
+Hello Emma Wilson, this is a reminder for your Python lesson appointment on 2026-12-12 at 13:00 with Room A. Reply to this message if you need to reschedule.
+
+Appointment #4 | 2026-12-13 10:00 | +213 555 010 104
+Bonjour Karim Haddad, nous vous rappelons votre rendez-vous pour Dental check-up le 2026-12-13 à 10:00 avec Dr. Amrani. Répondez à ce message si vous devez le déplacer.
